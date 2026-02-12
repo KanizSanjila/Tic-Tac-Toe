@@ -7,7 +7,7 @@ body{
     background-color:#BF4646;
     text-align: center;
 }
-main h1{
+main h1, .msg-container{
     color: aliceblue;
 }
 .container{
@@ -42,4 +42,16 @@ main h1{
     color: #fff;
     border-radius: 1rem;
     border: none;
+}
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none; 
+}
+
+.hide{
+    display: none;
 }
